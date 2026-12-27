@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinking Online Shop</title>
+
+    <link rel="stylesheet" href="B_Style.css">
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+<body>
+    <header>
+        <div class="d-flex justify-content-center align-items-center p-2  header-search-bar">
+            <form class="search-bar-icon w-50" role="search">
+                <div class="input-group">
+                    <input id="search-input" class="form-control input-class" type="search" placeholder="Search by name or first letter..." aria-label="Search" oninput="loadProductSearchByName(this.value)">
+                    <button onclick="loadProductSearchByName(document.getElementById('search-input').value)" class="btn search-btn fw-bold" type="button">
+                        <i  class="bi bi-search"></i> Search
+                    </button>
+                </div>
+            </form>
+        </div>
+
+
+    </header>
+
+    <main class="">
+
+        <section class="home-card-container">
+
+            <div id="all-card-container" class="all-card-container">
+
+            </div>
+
+            <div class="cart-container ">
+                <h3 class="text-center">Total Cart: <span id="product-add-cnt-cart" class="product-add-cnt-cart">0</span></h3>
+
+                <div class="cart-info-bar d-flex justify-content-around gap-2">
+                    <h5 class="fw-bold">SL</h5>
+                    <h5 class="fw-bold">Img</h5>
+                    <h5 class="fw-bold">Name</h5>
+
+                </div>
+                <div id ="cart-adding-product-container" class="cart-adding-product-container" >
+
+
+                </div>
+            </div>
+
+            <dialog id="details-modal" class="details-modal">
+                <div id="details-card-container"></div>
+            </dialog>
+
+
+        </section>
+
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="C_OnlineSuperShop.js"></script>
+</body>
+</html>
